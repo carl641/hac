@@ -968,3 +968,6 @@ a.project:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 /* Home: "Inside Every Cabinet" standards, on white so it separates from the tan reviews above */
 .q-split.q-home { background: var(--white); }
 .q-body .q-more { display: inline-block; margin-top: 1.8rem; }
+
+/* Trustindex reviews widget */
+.ti-widget-wrap { margin-bottom: clamp(20px, 3vw, 32px); }
