@@ -222,7 +222,16 @@ p { margin: 0 0 1em; }
   transform: translate(-50%, -50%);
   border: 0;
 }
-.hero-overlay { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,.15) 30%, rgba(0,0,0,.5) 100%); }
+/* Glossy frosted glass over the video: blur + a soft diagonal sheen, darker toward the text */
+.hero-overlay {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(135deg, rgba(255,255,255,.16) 0%, rgba(255,255,255,.04) 38%, rgba(255,255,255,0) 55%),
+    radial-gradient(ellipse 70% 55% at 50% 78%, rgba(0,0,0,.38), transparent 75%),
+    linear-gradient(to bottom, rgba(0,0,0,.18) 20%, rgba(0,0,0,.55) 100%);
+  -webkit-backdrop-filter: blur(7px) saturate(1.25) brightness(.95);
+  backdrop-filter: blur(7px) saturate(1.25) brightness(.95);
+}
 .hero-content {
   position: relative; z-index: 1;
   max-width: 1100px;
@@ -232,13 +241,14 @@ p { margin: 0 0 1em; }
 .hero h1 {
   font-family: var(--serif);
   font-weight: 600;
-  font-size: clamp(1.9rem, 3.6vw, 3rem);
-  line-height: 1.22;
+  font-size: clamp(2.3rem, 4.6vw, 4rem);
+  line-height: 1.15;
+  letter-spacing: -.005em;
   color: var(--white);
-  text-shadow: 0 2px 18px rgba(0,0,0,.35);
-  margin-bottom: .5em;
+  text-shadow: 0 2px 4px rgba(0,0,0,.35), 0 4px 28px rgba(0,0,0,.55);
+  margin-bottom: .45em;
 }
-.hero-sub { font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: rgba(255,255,255,.92); text-shadow: 0 1px 12px rgba(0,0,0,.35); margin: 0 auto 2.2em; max-width: 680px; }
+.hero-sub { font-size: clamp(1.15rem, 1.8vw, 1.4rem); font-weight: 500; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.45), 0 2px 16px rgba(0,0,0,.5); margin: 0 auto 2.2em; max-width: 720px; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1.5rem 2.75rem; }
 
 /* Intro statement */
