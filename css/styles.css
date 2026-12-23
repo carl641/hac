@@ -505,7 +505,8 @@ p { margin: 0 0 1em; }
 .cta-band h2 { color: var(--white); }
 /* Embedded Jotform (form 263565765307062); its own styling is edited in Jotform */
 .form-embed { min-width: 0; }
-.form-embed iframe { display: block; width: 100%; max-width: 100%; border: 0; }
+/* !important: Jotform's script sets an inline width of 10px */
+.form-embed iframe { display: block; width: 100% !important; max-width: 100%; border: 0; }
 .contact-form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .contact-form label span { display: block; font-size: .78rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; margin-bottom: .35em; color: #cfc6b8; }
 .contact-form input, .contact-form textarea, .contact-form select {
