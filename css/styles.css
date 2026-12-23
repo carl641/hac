@@ -503,16 +503,10 @@ p { margin: 0 0 1em; }
 .cta-band { background: var(--charcoal); color: #ddd7cf; padding: clamp(60px, 8vw, 100px) 0; }
 .cta-inner { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
 .cta-band h2 { color: var(--white); }
-/* Placeholder where an embedded form (Formspree, HubSpot, Jotform, etc.) will go */
-.form-placeholder {
-  min-height: var(--ph-h, 380px); display: flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: .4rem; padding: 2rem; text-align: center; color: #cfc6b8;
-  border: 2px dashed rgba(232,195,90,.55); background: rgba(255,255,255,.04);
-}
-.form-placeholder svg { width: 40px; height: 40px; color: var(--gold-light); margin-bottom: .4rem; }
-.form-placeholder .ph-title { margin: 0; font-weight: 600; font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; color: var(--white); }
-.form-placeholder .ph-note { margin: 0; }
-.form-placeholder .ph-fields { margin: .6rem 0 0; max-width: 30em; font-size: .85rem; line-height: 1.6; opacity: .75; }
+/* Embedded Jotform (form 263565765307062); its own styling is edited in Jotform */
+.form-embed { min-width: 0; }
+/* !important: Jotform's script sets an inline width of 10px */
+.form-embed iframe { display: block; width: 100% !important; max-width: 100%; border: 0; }
 .contact-form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .contact-form label span { display: block; font-size: .78rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; margin-bottom: .35em; color: #cfc6b8; }
 .contact-form input, .contact-form textarea, .contact-form select {
@@ -850,14 +844,7 @@ a.project:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .step-row h3 { font-family: var(--serif); font-size: 1.7rem; }
 .step-row .checklist { margin: 1em 0 0; }
 
-/* Light warm band so it doesn't run into the dark footer below */
-.cta-simple { background: #ece3d3; color: var(--muted); text-align: center; padding: clamp(60px, 8vw, 100px) 0; }
-.cta-simple h2 { color: var(--ink); max-width: 820px; margin-left: auto; margin-right: auto; }
-.cta-simple .eyebrow { color: var(--gold-dark); }
-.cta-simple .btn-glass { background: rgba(42,29,20,.08); color: var(--ink); }
-.cta-simple .btn-glass:hover { background: rgba(42,29,20,.15); }
-.cta-simple p { max-width: 640px; margin: 0 auto 2em; }
-.cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.cta-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 1.6em; }
 
 .info-list { list-style: none; padding: 0; margin: 2em 0 0; }
 .info-list li { padding: 1em 0; border-top: 1px solid rgba(255,255,255,.14); }
@@ -943,9 +930,6 @@ a.project:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .cta-band.light .info-list a:hover { color: var(--gold-dark); }
 .cta-band.light .info-list, .cta-band.light .hours dd { color: var(--ink); }
 .cta-band.light .hours dt { color: var(--muted); opacity: 1; }
-.cta-band.light .form-placeholder { background: var(--sand); border-color: rgba(140,106,18,.45); color: var(--muted); }
-.cta-band.light .form-placeholder svg { color: var(--gold-dark); }
-.cta-band.light .form-placeholder .ph-title { color: var(--ink); }
 
 /* Linked credentials keep their look; a subtle underline on hover shows they open the BBB profile */
 .stat-link { display: block; text-decoration: none; }
